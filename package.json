@@ -1,0 +1,18 @@
+{
+  "name": "llm-vram-lab",
+  "version": "1.0.0",
+  "description": "Calculer la VRAM d'un LLM local : formules tirées de llama.cpp, vérifiées sur de vrais fichiers GGUF",
+  "scripts": {
+    "test": "vitest run",
+    "scenarios": "tsx scripts/scenarios.ts"
+  },
+  "author": "Nafia Amaziane",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}
